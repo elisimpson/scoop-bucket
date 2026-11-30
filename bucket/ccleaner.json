@@ -31,7 +31,7 @@
     ],
     "checkver": {
         "url": "https://www.ccleaner.com/ccleaner/builds",
-        "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:159.0) Gecko/20100101 Firefox/159.0",
+        "useragent": "Scoop",
         "regex": "portable/ccsetup(\\d)(\\d+).zip",
         "replace": "$1.$2"
     },
