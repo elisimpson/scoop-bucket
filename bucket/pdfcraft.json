@@ -22,6 +22,7 @@
             "PdfCraft"
         ]
     ],
+    "persist": "PdfCraftData",
     "checkver": "github",
     "autoupdate": {
         "architecture": {
