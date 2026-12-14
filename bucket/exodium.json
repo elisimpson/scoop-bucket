@@ -8,7 +8,7 @@
     "post_install": "Remove-Item $dir\\`$*, $dir\\Uninstall* -Force -Recurse",
     "shortcuts": [
         [
-            "Exodium.exe",
+            "exodium.exe",
             "Exodium"
         ]
     ],
