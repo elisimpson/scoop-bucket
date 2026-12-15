@@ -14,7 +14,7 @@
     },
     "pre_install": [
         "Expand-7zipArchive -Path $dir\\$fname -DestinationPath $dir -Switches '-xr!$* -xr!Mp3tagUninst*' -Removal",
-        "Get-ChildItem $dir\\lang -Include *.lng, *.ico -Exclude English.* -Recurse | Remove-Item -Recurse"
+        "Get-ChildItem $dir\\lang -Exclude English.lng -Recurse | Remove-Item -Recurse"
     ],
     "shortcuts": [
         [
