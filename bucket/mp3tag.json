@@ -8,12 +8,12 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://download.mp3tag.de/mp3tag-v3.37.1-x64-setup.exe#/dl.7z",
+            "url": "https://download.mp3tag.de/mp3tag-v3.37.1-x64-setup.exe",
             "hash": "161bcf2a84e30e25769686056e00841d3f44ac930c88e875c284d1cd695ed1d8"
         }
     },
     "pre_install": [
-        "Remove-Item $dir\\`$*, $dir\\Mp3tagUninst* -Recurse",
+        "Expand-7zipArchive -Path $dir\\$fname -DestinationPath $dir -Switches '-xr!$* -xr!Mp3tagUninst*' -Removal",
         "Get-ChildItem $dir\\lang -Include *.lng, *.ico -Exclude English.* -Recurse | Remove-Item -Recurse"
     ],
     "shortcuts": [
@@ -29,7 +29,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://download.mp3tag.de/mp3tag-v$version-x64-setup.exe#/dl.7z"
+                "url": "https://download.mp3tag.de/mp3tag-v$version-x64-setup.exe"
             }
         }
     }
