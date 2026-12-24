@@ -1,10 +1,10 @@
 {
-    "version": "1.0.33",
+    "version": "1.0.34",
     "description": "Yet another unofficial cross-platform MEGA downloader/uploader/streaming suite",
     "homepage": "https://github.com/tonikelope/megabasterd",
     "license": "GPL-3.0-only",
-    "url": "https://github.com/tonikelope/megabasterd/releases/download/1.0.33/MegaBasterd2-1.0.33-Windows-x64.zip",
-    "hash": "87acdff7bc23804c835582ac7b60fbd8dac6008a456545042d1bf4ca8391243d",
+    "url": "https://github.com/tonikelope/megabasterd/releases/download/1.0.34/MegaBasterd2-1.0.34-Windows-x64.zip",
+    "hash": "217036dabb03f7bfe88e481e6d792691af28c06b5f367d3f0150ea677edd9616",
     "shortcuts": [
         [
             "MegaBasterd2.exe",
